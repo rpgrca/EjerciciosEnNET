@@ -39,5 +39,6 @@ public class SolutionTest
         }
     }
 
-    private int MyCode(int start, int end, int step) => (start > end ? 0 : ((end -= (end - start) % step) + start) * (1 + (end - start) / step) / 2);
+    private long MyCode(int start, int end, int step) =>
+        start > end ? 0 : ((long)(end -= (end - start) % step) + start) * (1 + (end - start) / step) / 2;
 }
