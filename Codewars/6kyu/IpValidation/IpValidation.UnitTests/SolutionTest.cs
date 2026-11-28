@@ -28,6 +28,9 @@ public class SolutionTest
         Assert.AreEqual(false, Kata.IsValidIp("12.34.56 .1"));
         Assert.AreEqual(false, Kata.IsValidIp("12.34.56.-1"));
         Assert.AreEqual(false, Kata.IsValidIp("123.045.067.089"));
+        Assert.AreEqual(false, Kata.IsValidIp("-1.2.3.4"));
+        Assert.AreEqual(false, Kata.IsValidIp("1.-2.3.4"));
+        Assert.AreEqual(false, Kata.IsValidIp("1.2.-3.4"));
     }
 
     [Test]
